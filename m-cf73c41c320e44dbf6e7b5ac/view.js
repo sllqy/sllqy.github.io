@@ -27,7 +27,7 @@ $('reader').querySelector('.note').innerHTML=flourish;
 const app=$('app'), reader=$('reader'),tools=$('tools');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 let current=null,tearDown=null,mode=null,paintAgain=null;
-const brand='<div class="brand" lang="en">PUPPY POST</div>';
+const brand='<div class="brand" lang="en">KNIGHT POST</div>';
 const percent=(n,d)=>(100*n/d).toFixed(4)+'%';
 function source(id,name){return config.files[id+'-'+name]||config.files[id];}
 function coverStamp(el,id){
@@ -74,7 +74,7 @@ reader.addEventListener('close',()=>{if(current&&$('hit'))$('hit').focus({preven
 function nav(){}
 function film(id,showFinal=false){
  const item=defs[id];
- document.title=item.title+' · Puppy Post';
+ document.title=item.title+' · Knight Post';
  app.innerHTML='<section class="delivery">'+
  '<header class="mast">'+brand+'<h1>'+item.title+'</h1></header>'+
  '<div class="rim" id="stage" data-state="loading">'+
